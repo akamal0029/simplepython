@@ -6,7 +6,7 @@ metadata:
 spec:
   project: default
   source:
-    repoURL: "https://github.com/akamal002/simplepython.git"
+    repoURL: "https://github.com/akamal0029/simplepython.git"
     targetRevision: HEAD
     path: simplepython/k8s
   destination:

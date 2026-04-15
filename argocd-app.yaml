@@ -8,7 +8,7 @@ spec:
   source:
     repoURL: "https://github.com/akamal0029/simplepython.git"
     targetRevision: HEAD
-    path: simplepython/k8s
+    path: k8s
   destination:
     server: https://kubernetes.default.svc
     namespace: default

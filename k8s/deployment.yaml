@@ -1,0 +1,20 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: simple-python
+spec:
+  replicas: 3
+  selector:
+    matchLabels:
+      app: simple-python
+  template:
+    metadata:
+      labels:
+        app: simple-python
+    spec:
+      containers:
+        - name: simple-python
+          image: simple-python:latest
+          imagePullPolicy: Never
+          ports:
+            - containerPort: 8000
